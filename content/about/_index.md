@@ -2,11 +2,11 @@
 title: "About"
 ---
 
+Hi, I'm Jack! I'm an economist from Scotland who cares about making the world a better place.
 
+In the 30 years of my life I've lived on 3 continents in 4 countries. Born and raised in Scotland, I had a small interlude spending a year in Mumbai when I was 13. I did my university education (in economics and economic development) in Scotland as well, before moving to London and joining the UK Civil Service. In 2022 I was accepted onto the ODI Fellowship Programme - spending the subsequent 2ish years working as a data scientist for the National Institute of Statistics Rwanda in Kigali. I had a short stint at the IGC in Jordan, living in Amman for roughly 6 months, before moving back to the UK in late 2025. I now reside in London and continue to work as an economist. 
 
-I’m originally from Scotland, where I have lived for most of my life. I spent 1-year living in Mumbai when I was 12/13 after my Mums job took us overseas. Following that I returned to Scotland to finish my education, including Undergraduate and Masters degrees in Economics.
+This website contains a collection of my writing on various topics, mainly focused on economics, AI, and development. 
 
-After completing my education I lived and worked for 3 years in London as a UK civil servant economist before starting my current job as a data scientist for the Government of Rwanda. I’ll be in Rwanda until at least December 2024 and aspire to see as much as Africa as is possible in that time.
-
-My current favourite hobbies are climbing (both bouldering and rope), football, boxing, and reading. Though I’ve also caught a bit of a travel bug now that I’ve started to visit places on my own.
+Always looking to meet new people, so if you're passing through London (or Scotland) and want to say hello, please do reach out via my social media links below! 
 
