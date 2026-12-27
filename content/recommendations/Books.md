@@ -2,7 +2,7 @@
 Title: Books
 ---
 
-This is a list of books that I would recommend. My goodreads profile is [here](https://www.goodreads.com/user/show/146508944-jack-d) where I have more detailed ratings/reviews. 
+This is a list of books that I would recommend. My goodreads profile is [here](https://www.goodreads.com/user/show/146508944-jack-d) where I have more detailed ratings/reviews. You can also see [what I've read recently](/reading/goodreads/). 
 
 ### Economic Development
 

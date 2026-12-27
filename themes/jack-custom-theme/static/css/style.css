@@ -159,3 +159,58 @@ a:link, a:visited {
 .small-text {
   font-size: 0.8em;
 }
+
+
+/* READING PAGE (these class names come from the Goodreads widget) */
+
+.goodreads .gr_custom_header_1 {
+  display: none; /* the page already has a title */
+}
+
+.goodreads .gr_custom_each_container_1 {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  grid-template-rows: auto auto auto 1fr;
+  column-gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.4);
+}
+
+.goodreads .gr_custom_each_container_1 > div {
+  grid-column: 2;
+}
+
+.goodreads .gr_custom_each_container_1 > .gr_custom_book_container_1 {
+  grid-column: 1;
+  grid-row: 1 / 5;
+}
+
+.goodreads .gr_custom_book_container_1 img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.goodreads .gr_custom_title_1 {
+  grid-row: 1;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.goodreads .gr_custom_author_1 {
+  grid-row: 2;
+  font-size: 0.8em;
+}
+
+.goodreads .gr_custom_rating_1 {
+  grid-row: 3;
+}
+
+.goodreads .gr_custom_review_1 {
+  grid-row: 4;
+  font-size: 0.8em;
+}
+
+.goodreads center {
+  margin-top: 1.5rem;
+}
