@@ -1,5 +1,6 @@
 ---
 title: Writing
+draft: true
 ---
 
 I want to write more and the best way to write more is to find the things that I find most compelled to write about. This is a living list of things that I find interesting and want to write about in the future. 

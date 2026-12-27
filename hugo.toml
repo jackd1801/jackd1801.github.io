@@ -29,8 +29,3 @@ theme = 'jack-custom-theme'
     name = "Recommendations"
     url = "/recommendations"
     weight = 45
-  [[menu.main]]
-    identifier = "projects"
-    name = "Projects"
-    url = "/projects"
-    weight = 60

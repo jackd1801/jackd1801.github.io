@@ -1,5 +1,6 @@
 ---
 title: Projects
+draft: true
 type: custom
 layout: list_nodate
 ---
