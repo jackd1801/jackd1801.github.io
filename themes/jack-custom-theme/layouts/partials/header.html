@@ -7,6 +7,38 @@
 
 	<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
 
+	<!-- Set the theme before the page is drawn, so dark mode doesn't flash white -->
+	<script>
+		(function () {
+			var root = document.documentElement;
+			var system = window.matchMedia("(prefers-color-scheme: dark)");
+			var saved = null;
+			try { saved = localStorage.getItem("theme"); } catch (e) {}
+
+			function apply(theme) {
+				root.dataset.theme = theme;
+				var button = document.querySelector(".theme-toggle");
+				if (button) button.setAttribute("aria-pressed", theme === "dark");
+			}
+
+			function current() {
+				return saved || (system.matches ? "dark" : "light");
+			}
+
+			apply(current());
+			system.addEventListener("change", function () { apply(current()); });
+
+			document.addEventListener("DOMContentLoaded", function () {
+				apply(current());
+				document.querySelector(".theme-toggle").addEventListener("click", function () {
+					saved = current() === "dark" ? "light" : "dark";
+					try { localStorage.setItem("theme", saved); } catch (e) {}
+					apply(saved);
+				});
+			});
+		})();
+	</script>
+
 	<link rel="stylesheet" href="/css/style.css" type="text/css" media="all" />
 
 	{{ with .OutputFormats.Get "rss" -}}

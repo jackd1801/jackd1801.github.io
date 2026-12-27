@@ -1,7 +1,39 @@
+/* THEME COLOURS */
+
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --text: #333;
+  --link: #034694;
+  --header-bg: #034694;
+  --header-text: #BFDDF7;
+  --header-line: #EE242C;
+  --icon-twitter: #034694;
+  --icon-github: #000;
+  --icon-email: #EE242C;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121212;
+  --text: #e6e6e6;
+  --link: #ff6b6b;
+  --header-bg: #000;
+  --header-text: #fff;
+  --header-line: #EE242C;
+  --icon-twitter: #1DA1F2;
+  --icon-github: #fff;
+  --icon-email: #EE242C;
+}
+
 /* LAYOUT */
 
+html {
+  background: var(--bg);
+}
+
 body {
-  color: #333;
+  color: var(--text);
   font-size: 150%;
   line-height: 1.5;
   max-width: 50rem;
@@ -19,7 +51,8 @@ html, body {
   margin: 0;
   padding: 0;
   height: 5rem; /* Or whatever height you prefer */
-  background: #034694;
+  background: var(--header-bg);
+  box-shadow: inset 0 -4px 0 var(--header-line);
   display: flex;
   align-items: center; /* vertically center the items */
   justify-content: center; /* horizontally center the items */
@@ -59,7 +92,7 @@ h1 {
 .main-menu li a {
   text-decoration: none;
   padding: 0rem;
-  color: #E5BE01;
+  color: var(--header-text);
 }
 
 .logo, .main-menu {
@@ -68,20 +101,47 @@ h1 {
 }
 
 a:link, a:visited {
-  color: #034694; /* Change this to whatever color you want */
+  color: var(--link);
 }
 
 
 @media screen and (max-width: 48rem) {
-  .site-nav,
+  .site-header {
+    height: auto; /* grow to fit the stacked menu */
+    padding: 0.5rem 0;
+  }
+
   .main-menu {
     flex-direction: column;
+    margin-bottom: 0;
   }
 
   .site-nav a {
     padding: 0.0rem;
     padding-left: 0;
   }
+}
+
+/* DARK MODE SWITCH */
+
+.theme-toggle {
+  display: none; /* only shown once the script in header.html has run */
+  margin: 0 1rem 0 0;
+  padding: 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--header-text);
+  line-height: 0;
+  cursor: pointer;
+}
+
+[data-theme] .theme-toggle {
+  display: block;
+}
+
+[data-theme="light"] .icon-sun,
+[data-theme="dark"] .icon-moon {
+  display: none;
 }
 
 /* LISTS */
