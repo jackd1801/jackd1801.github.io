@@ -2,7 +2,6 @@
 title: "Notes on Attention and Tech"
 date: 2026-12-28
 readingTime: TRUE
-draft: TRUE
 categories: ["Inkmas", "Writing", "AI", "Economics"]
 ---
 
