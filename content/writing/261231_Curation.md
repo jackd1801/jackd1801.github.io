@@ -1,12 +1,22 @@
 ---
-title: The age of Curation
-date: 2023-11-09
+title: Curation, Curation, Curation
+date: 2026-12-31
 readingTime: True
-draft: True
+categories: ["Inkmas", "Writing"]
 ---
 
-To me this has already been true for at least 5 years, if not more. With the expansion of the internet and the amount of people connected online, content in general has exploded. Given we haven't had any commesurate extension to the length of the day this has meant we've had to become more and more selective as to what content receives our attention. 
+*This is the seventh in a series of 12 posts over the next 12 days through my participation in [Inkmas](https://twelvedaysofinkmas.blog/). See all posts [here](/categories/inkmas/).*
 
-Twitter (now X) is the most pure form of this. Your entire feed and content stream is determined by who you choose to follow. You are the curator of what you'll see and it's important to think about this at the meta level to make sure you're doing it in a way that makes you feel good. In keeping with Visas focus on what you want to see more of, over time, I've unfollowed accounts that actively make me upset or frustrated when I engage with their content. I think 
+Building on the theme of my [Attention and Tech post](/writing/261228_notesonattentiontech/) from day 4, a huge part of effectively managing attention is going to be dependent on the effective curation of content. 
 
-I think some other people have already touched on this in some of their writing, including Visa and Tyler Cowen. 
+In previous generations, due to the limited distribution of content, curation happened at the platform layer. When TVs first came about you could only choose from a few channels, and therefore your content was already heavily filtered before you'd even seen it. What made the news was entirely up to the editors and journalists of the time. Similarly, with movies and TV shows, the lack of wide distribution that we have today meant that people were relatively limited in their options of what to choose from and curation wasn't really a skill they had to develop. 
+
+With the rise of the internet, and now AI, content has become easier to create and supply has exploded. There is far too much to ever consume in our own lifetimes and being selective about what you consume is more important than ever. Having an effective system for filtering content is therefore essential for living in the modern world. 
+
+Twitter (now X) is the purest form of this. Your entire feed and content stream is determined by who you choose to follow. You are the curator of what you'll see and it's important to think about this at the meta level to make sure you're doing it in a way that makes you feel good. In keeping with [Visa](https://x.com/visakanv)'s mantra of 'focus on what you want to see more of', over time, I've unfollowed accounts that actively make me upset or frustrated when I engage with their content. When using the For You page, I'm also active in marking content I find distasteful or irrelevant as 'not interested'. Twitter is my main social media, and ends up being where I see a lot of relevant news content as well - at least initially. Being meticulous about what I see in my feed has made it much more valuable to me as a consumer. Protecting my attention is a bit harder as it's easy to just keep scrolling - but the high information density means that I can get tired out relatively quickly, rather than going into the infinite content loop of short-form video.  
+
+Of course, not everyone uses Twitter, and lots of social media platforms have the curation done for you. While you can train the algorithm, it's not as feasible to be militant about what you see. And so giving more time to platforms which allow for curation of content is an important part of retaining control of your attention. 
+
+More generally, I think people who care about what they consume will cluster around a set of elite tastemakers. Not everyone has time or energy to figure out what they should give their attention to at all times. I already do this by reading lots of books and articles recommended by people I've found to have similar taste to me, including [Tyler Cowen](https://x.com/tylercowen), [Patrick Collison](https://x.com/patrickc), [Tom Forth](https://x.com/thomasforth), and [Alex Imas](https://x.com/alexolegimas). 
+
+At a higher level of abstraction, I think [Works in Progress](https://worksinprogress.co/) is an early example of how new media companies will develop as curators for those who care about what they consume. They focus on producing a limited set of issues (6 per year), each with highly researched, interesting and relevant human-written content. Traditional media outlets have already shown signs of failing at this task, with the [FT](https://www.thedailybeast.com/financial-times-adds-ai-disclosure-to-harvard-professor-ricardo-hausmanns-trump-tariffs-column/) and [WSJ](https://notus.org/media/stanley-druckenmillers-wsj-op-ed-bessent-ai) both publishing heavily AI-generated op-eds in the past 6 months. Such new organisations will have to be rigorous in applying strict standards and respecting the time of those who choose to consume what they produce. Encouraging more consumers to demand this level of quality will be increasingly tough when the competition is AI-generated content tailored exactly to their algorithmic taste, but it is a battle worth fighting. 
